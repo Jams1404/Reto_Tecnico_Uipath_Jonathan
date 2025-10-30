@@ -1,0 +1,21 @@
+{
+  "$schema": "https://cloud.uipath.com/draft/2024-12/entry-point",
+  "entryPoints": [
+    {
+      "filePath": "Main.xaml",
+      "uniqueId": "f1ff303e-1a66-4fd6-adf4-e8d442954d34",
+      "type": "process",
+      "output": {
+        "type": "object",
+        "properties": {
+          "out_TransactionData": {
+            "type": "array",
+            "items": {
+              "type": "object"
+            }
+          }
+        }
+      }
+    }
+  ]
+}

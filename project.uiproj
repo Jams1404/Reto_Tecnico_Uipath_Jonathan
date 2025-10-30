@@ -1,0 +1,6 @@
+{
+  "Name": "Reto Técnico Automatización UiPath",
+  "ProjectType": "Process",
+  "Description": "El proyecto automatiza la lectura y procesamiento de un archivo CSV con más de 60,000 registros. ",
+  "MainFile": "Main.xaml"
+}
